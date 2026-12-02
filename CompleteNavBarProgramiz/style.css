@@ -1,0 +1,36 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    height: 200vh;
+}
+.navbar{
+    background: #111;
+    height: 70px;
+    color: white;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+}
+.navbar-item{
+    display: inline-block;
+    margin: 4px 10px;
+    float: right;
+}
+.logo{
+    font-size: 20px;
+    float: left;
+}
+.navbar-item offer{
+    position: relative;
+}
+.offer-badge{
+    background-color: red;
+    border-radius: 15px;
+    padding: 5px 8px;
+    font-size: 12px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}

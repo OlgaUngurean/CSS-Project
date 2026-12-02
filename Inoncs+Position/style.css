@@ -1,0 +1,26 @@
+.notifications{
+    background: #ddd;
+    height: 100px;
+    width: 100px;
+}
+.icon{
+    font-size: 36px;
+    position: relative;
+    left: 25px;
+    top: 25px;
+}
+.notifications1 {
+    background: #ddd;
+    display: inline-block;
+    margin: 50px;
+    padding: 30px;
+    font-size: 36px;
+    position: relative;
+}
+.badge {
+font-size: 24px;
+line-height: 16px;
+position: absolute;
+top: 0px;
+right: 0px;
+}

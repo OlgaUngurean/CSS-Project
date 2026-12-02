@@ -1,0 +1,23 @@
+a{
+    background-color: #6603fc;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 50px 50px 50px 50px;
+    border: 2px dashed red;
+    border-radius: 50%;
+    display: block;
+    width: 70px;
+    margin: 30px;
+}
+div{
+    width: 200px;
+    height: 200px;
+    background-color: #ffa500;
+    border-radius: 50%;
+}
+article{
+    width: 200px;
+    height: 200px;
+    border: 10px solid green;
+    border-radius: 50%;
+}

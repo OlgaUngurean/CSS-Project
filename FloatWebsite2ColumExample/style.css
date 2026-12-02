@@ -1,0 +1,20 @@
+.box1{
+    height: 200px;
+    width: 300px;
+    border-radius: 20px;
+    background: #ddd;
+    float: left;
+}
+.box2{
+    height: 200px;
+    width: 300px;
+    border-radius: 20px;
+    background: #aaa;
+    float:right;
+}
+.clearfix::after{
+    content: "";
+    display: table;
+    clear: both;
+
+}

@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.courses-container{
+    background-color: #fff5e7;
+    padding: 32px;
+    font-family: "Euclid Circular A", sans-serif;
+}
+.course-card{
+    background-color: #fff;
+    padding: 32px 16px;
+    margin: 16px;
+    border-radius: 8px;
+    display: inline-block;
+    text-align: center;
+    border: 1px solid #ddd;
+    width: 240px;
+}
+.courses-title{
+    color: #25265e;
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+.course-title{
+font-size: 18px;
+color: #25265e;
+margin-bottom: 12px;
+text-align: left;
+font-weight: bold;
+}
+.course-image{
+width: 160px;
+height: 160px;
+margin-bottom: 16px;
+}
