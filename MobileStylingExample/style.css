@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-size: 16px;
+    padding: 4px 8px;
+}
+@media (min-width: 480px){
+    body{
+        font-size: 18px;
+        padding: 8px 12px;
+    }
+}
+@media (min-width: 768px){
+   body{
+    font-size: 20px;
+    padding: 12px 14px;
+   }
+}
+@media (min-width: 1024px){
+    body{
+        font-size: 22px;
+        padding: 14px 16px;
+    }
+}
