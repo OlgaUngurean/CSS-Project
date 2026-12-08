@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#container{
+    padding: 10px;
+    height: 200px;
+    background: #deddd9;
+    display: flex;
+}
+.item {
+    color: white;
+    padding: 10px;
+    height: 100px;
+    border-radius: 15px;
+}
+.bluebox{
+    background: #1c768f;
+}
+.yellowbox{
+    background: #fa991c;
+}
+.redbox{
+    background: #fa234a;
+}
+#container1{
+    padding: 10px;
+    height: 200px;
+    background: #deddd9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bluebox1{
+    background: #1c768f;
+}
+.yellowbox1{
+    background: #fa991c;
+}
+.redbox1{
+    background: #fa234a;
+}
