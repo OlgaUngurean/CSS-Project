@@ -78,3 +78,22 @@
 .box5:active{
     scale: 0.5 2;
 }
+.box-tr{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box6{
+    background-color: #50e3c2;
+}
+.box7{
+    background-color: #3a8106;
+    transition: 1.5s ease;
+}
+.box-tr:active{
+    rotate: 45deg;
+    scale: 1.2;
+}
