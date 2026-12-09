@@ -173,7 +173,7 @@ main{
 button{
     transition: rotate 1s linear;
 }
-.yes1:hover{
+.yes:hover{
     rotate: 360deg;
 }
 .no:hover{
