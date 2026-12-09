@@ -170,3 +170,12 @@ main{
     background-color: #e08d3c;
     transition: translate 2s cubic-bezier(0.075, 0.82, 0.165, 1);
 }
+button{
+    transition: rotate 1s linear;
+}
+.yes1:hover{
+    rotate: 360deg;
+}
+.no:hover{
+    scale: 1.5;
+}
