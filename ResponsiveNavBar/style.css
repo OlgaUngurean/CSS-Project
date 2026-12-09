@@ -81,8 +81,12 @@ body{
     padding: 0.5rem;
     display: block;
 }
+.sidebar a:hover{
+    color: white;
+}
 .content{
     width: 80%;
+    
 }
 }
 @media (min-width: 901px){
@@ -95,5 +99,9 @@ body{
 }
 .nav-links a{
     font-size: 1.2rem;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
 }
 }
