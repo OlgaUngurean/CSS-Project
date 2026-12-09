@@ -40,3 +40,15 @@
 .box2:active{
     rotate: 60deg;
 }
+.box3{
+    height: 100px;
+    width: 100px;
+    background-color: #50e3c2;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box3:active{
+    rotate: -60deg;
+}
