@@ -63,3 +63,23 @@ translate: 0px 100px;
 .box1{
  animation: box-animation 3s linear infinite;
 }
+.box2{
+    height: 120px;
+    width: 120px;
+    background-color: #50e3c2;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@keyframes box2-animation{
+    0%{
+        translate: 0px 0px;
+    }
+  100%{
+    translate: 0px 0px;;
+  }
+}
+.box2{
+ animation: box-animation 3s linear;
+}
