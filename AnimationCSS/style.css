@@ -97,3 +97,29 @@
     rotate: 45deg;
     scale: 1.2;
 }
+#container{
+    text-align: center;
+}
+button{
+    padding: 15px 30px;
+    font-size: 16px;
+    border-radius: 10px;
+    margin: 10px;
+    color: white;
+    border: 1px solid #666;
+    transition: rotate 1s ease;
+}
+.yes{
+    background-color: #7b61ff;
+}
+.no{
+    background-color: #f9243d;
+}
+.yes:hover{
+    background-color: #5c579e;
+    rotate: 360deg;
+}
+.no:hover{
+    background-color: #b30519;
+    scale: 1.5;
+}
