@@ -33,3 +33,33 @@ translate: 0px 100px;
 .box:active{
  animation: box-animation 3s linear;
 }
+.box1{
+    height: 120px;
+    width: 120px;
+    background-color: #50e3c2;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@keyframes box1-animation{
+    0%{
+        translate: 0px 0px;
+    }
+    25%{
+        translate: 100px 0px;
+    }
+
+   50%{
+    translate: 100px 100px;
+}
+ 75%{
+translate: 0px 100px;
+ }
+  100%{
+    translate: 0px 0px;;
+  }
+}
+.box1{
+ animation: box-animation 3s linear infinite;
+}
