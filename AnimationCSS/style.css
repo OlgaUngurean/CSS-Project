@@ -52,3 +52,16 @@
 .box3:active{
     rotate: -60deg;
 }
+.box4{
+    height: 100px;
+    width: 100px;
+    background-color: #50e3c2;
+    border-radius: 15px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box4:active{
+    scale: 2;
+}
