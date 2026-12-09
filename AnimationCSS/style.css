@@ -27,5 +27,16 @@
 }
 .box1:active{
     translate: -50px -100px;
-
+}
+.box2{
+    height: 100px;
+    width: 100px;
+    background-color: #50e3c2;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box2:active{
+    rotate: 60deg;
 }
