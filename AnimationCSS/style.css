@@ -65,3 +65,16 @@
 .box4:active{
     scale: 2;
 }
+.box5{
+    height: 100px;
+    width: 100px;
+    background-color: #50e3c2;
+    border-radius: 15px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box5:active{
+    scale: 0.5 2;
+}
