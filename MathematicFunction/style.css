@@ -22,3 +22,19 @@
     color: white;
     background-color: purple;
 }
+.box3{
+    width: 200px;
+    height: 100px;
+    color: white;
+    background-color: green;
+}
+.box4{
+    width: min(200px, 30%);
+    height: 100px;
+    color: white;
+    background-color: purple;
+}
+.text{
+    font-size: clamp(16px, 2.6vw, 24px);
+    margin-bottom: 10px;
+}
