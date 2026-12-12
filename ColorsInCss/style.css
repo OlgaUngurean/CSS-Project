@@ -9,3 +9,9 @@
     background: linear-gradient(to right, blue, green);
 
 }
+.gradient-box1{
+    width:300px;
+    height: 200px;
+    background: linear-gradient(to bottom, #ff5733, #c70039);
+    
+}
