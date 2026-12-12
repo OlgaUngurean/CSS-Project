@@ -79,3 +79,31 @@
     color: white;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
+.action-button{
+    border-top: 1px solid #eaeaec;
+    padding-top: 16px;
+    gap: 12px;
+    display: flex;
+    flex-direction: column;
+}
+.action-button a{
+    background-color: #29283f;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s ease-in-out;
+
+}
+.action-button a:hover{
+    transform: scale(1.05);
+}
+.action-button a.secondary{
+    background-color: inherit;
+    color: #29283f;
+    border: 1px solid #29283f;
+}
