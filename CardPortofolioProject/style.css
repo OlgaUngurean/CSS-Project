@@ -60,3 +60,22 @@
     color: #7370f4;
     font-weight: 600;
 }
+.chips{
+    display: flex;
+    list-style-type: none;
+    padding: 12px 0;
+    justify-content: space-around;
+}
+.chip{
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 15px;
+    background-color: #eaeaec;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+.chip:hover{
+    background-color: #7370f4;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
