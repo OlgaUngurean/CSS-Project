@@ -41,3 +41,57 @@ section p{
     font-size: 18px;
     font-weight: 300;
 }
+/*-----Header section ---------*/
+.header{
+    display: flex;
+    padding: 10px min(5vw, 300px);
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 32px;
+    font-weight: 400;
+    font-family: Galdeano, sans-serif;
+    color: white;
+}
+.nav{
+    display: flex;
+    gap: 24px;
+}
+.nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+/*-------Hero Section--------*/
+section.hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 500px;
+    text-align: center;
+}
+section.hero img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 2px solid white;
+}
+section.hero h1{
+    font-size: 32px;
+    font-weight: 600;
+    color: #25265e;
+}
+section.hero p{
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    font-weight: 400;
+    color: #25265e;
+    text-transform: uppercase;
+}
