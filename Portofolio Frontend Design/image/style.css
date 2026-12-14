@@ -60,3 +60,34 @@ img{ /*Ensure the img resize proportionally to fit within their containers*/
     font-size: 16px;
     letter-spacing: 1px;
 }
+/*--------Hero section-------*/
+section.hero{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:8px;
+    min-height: 500px;
+    text-align: center;
+}
+section.hero img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;  /*Creates a circular image*/
+    object-fit: cover;   /*Ensures image covers the circle*/
+    margin-bottom: 20px;
+    border: 2px solid white;   /*Adds a clea white border*/ 
+}
+section.hero h1{
+    font-size: 32px;
+    font-weight: 600;
+    color: #25265e; /*Dark color for emphasis*/
+}
+section.hero p{
+   font-size: 18px;
+   letter-spacing: 1px;
+   margin-bottom: 10px;
+   font-weight: 400;
+   color: #25265e;
+   text-transform: uppercase;  /*Makes the subtitle all caps*/
+}
