@@ -360,7 +360,31 @@ a{
         /*Submit button takes full width*/
         margin-left: 0;
         /*Remove auto left margin*/
-    }
-    
+    }    
 }
-
+.footer{
+    background-color: #2c2e48;
+    text-align: center;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    /*Incresed left and right padding*/
+}
+.footer-text{
+    font-size: 16px;
+    margin: 0;
+}
+.heart{
+    color: red;
+}
+.footer-logos{
+    display: flex;
+    gap: 10px;
+    color: inherit;
+}
+.footer-logos img{
+    width: 20px;
+    height: 20px;
+}
