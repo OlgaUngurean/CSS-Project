@@ -95,3 +95,7 @@ section.hero p{
     color: #25265e;
     text-transform: uppercase;
 }
+/*----------About section-----------*/
+section.about{
+    display: flex;
+}
