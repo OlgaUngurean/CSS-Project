@@ -91,3 +91,12 @@ section.hero p{
    color: #25265e;
    text-transform: uppercase;  /*Makes the subtitle all caps*/
 }
+section.about {
+    display: flex;
+    flex-direction: column;
+    padding: min(10vw, 160px) min(10vw, 120px);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
