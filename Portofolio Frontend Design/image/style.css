@@ -100,3 +100,64 @@ section.about {
     align-items: center;
     gap: 32px;
 }
+section h2{
+    color: #25265e;
+    font-size: 32px;
+    font-weight: 600px;
+    text-align: center;
+}
+section p{
+    color: #25265e;
+    font-size: 18px;
+    font-weight: 300;
+}
+/*Blog card styling*/
+.card{
+    background-color: white;
+    border-radius: 8px; /*Rounded corners*/
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.1);
+    width: 300px; /*fixed width*/
+    text-align: center;
+    display: flex;
+    flex-direction: column; /*Stack content verticaly*/
+    gap:4px;
+    align-items: center;
+    padding: 24px 0; /*Adds padding*/
+    margin-bottom: 10px;
+
+}
+/*Blog card image*/
+.card img{
+    border-radius: 50%; /*circular image*/
+    width: 192px;
+    height: 192px;
+    object-fit:cover; /*ensure image fits the circle*/
+    margin-bottom: 16px;
+
+}
+/*Blog card title*/
+.card h3{
+    color: #25265e;
+    font-weight: 700;
+    font-size: max(1vw, 18px);
+    text-decoration: none;
+}
+/*Blog card source*/
+.card p{
+    font-size: 1rem;
+    color: #444576;
+}
+/*Read button*/
+.card button{
+    padding: 8px 30px;
+    background-color: #0556f3; /*button background*/
+    color:white;
+    border: none;
+    border-radius:4px;
+    cursor: pointer;
+    margin-top: 24px;
+}
+/*Button hover effect*/
+.card button:hover{
+    background-color: #6c6ce5;
+}
